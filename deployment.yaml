@@ -7,5 +7,5 @@ spec:
     spec:
       containers:
       - name: java-app
-        image: krishikaa39/javaupdate
+        image: krishikaa399/javaupdate
       restartPolicy: Never
