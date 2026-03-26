@@ -1,0 +1,11 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: java-job
+spec:
+  template:
+    spec:
+      containers:
+      - name: java-app
+        image: krishikaa39/javaupdate
+      restartPolicy: Never
